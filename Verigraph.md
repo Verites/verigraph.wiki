@@ -1,0 +1,3 @@
+Verigraph is a new tool for simulating and verifying graph grammars. The tool is implemented in the purely functional programming language Haskell and it currently implements important techniques such as critical pair analysis, construction of concurrent rules from rule sequences, construction of state space from graph grammar and (currently not optimized) model checking using CTL. 
+
+Important algorithms are implemented in a generic style, inspired by the framework of adhesive HLR systems. Most of the constructions are implemented in a style which is close to the formal definitions, which makes it easier to inspect for correctness. Although formal proofs of correctness are not yet provided.
