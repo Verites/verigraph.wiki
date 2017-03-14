@@ -1,0 +1,1 @@
+* Costa, A.; Bezerra, J; Azzi, G; Rodrigues, L; Becker, T. R.; Herdt, R. G.; Machado, R. [Verigraph: A System for Specification and Analysis of Graph Grammars](http://link.springer.com/chapter/10.1007/978-3-319-49815-7_5). In: Ribeiro L., Lecomte T. (eds) Formal Methods: Foundations and Applications. SBMF 2016. Lecture Notes in Computer Science, vol 10090. Springer, Cham
