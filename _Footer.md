@@ -1,0 +1,1 @@
+Copyright © Verites: Grupo de Verificação, Validação e Teste de Sistemas Computacionais
