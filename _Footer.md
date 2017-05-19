@@ -1,1 +1,1 @@
-Copyright © Verites: Grupo de Verificação, Validação e Teste de Sistemas Computacionais
+Copyright © [Verites: Grupo de Verificação, Validação e Teste de Sistemas Computacionais](http://www.ufrgs.br/verites)
