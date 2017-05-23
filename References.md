@@ -2,6 +2,8 @@
 
 - [[Lambers2010](http://dx.doi.org/10.14279/depositonce-2348)] Lambers, Leen. **Certifying Rule-Based Models using Graph Transformation**. Elektrotechnik und Informatik der Technischen Universität Berlin, 2010.
 
-- [[Machado2012](http://hdl.handle.net/10183/54887)] Machado, Rodrigo. **Higher-Order Graph Rewriting Systems** Universidade Federal do Rio Grande do Sul, 2012.
+- [[Machado2012](http://hdl.handle.net/10183/54887)] Machado, Rodrigo. **Higher-Order Graph Rewriting Systems**. Universidade Federal do Rio Grande do Sul, 2012.
 
 - [[Ribeiro1996](http://hdl.handle.net/10183/17618)] Ribeiro, Leila. **Parallel composition and unfolding semantics of graph grammars**. Technischen Universität Berlin, 1996.
+
+- [[Rozenberg1997](http://www.worldscientific.com/worldscibooks/10.1142/3303)] Rozenberg, Grzegorz. **Handbook of Graph Grammars and Computing by Graph Transformation**. vol. 1. 1997.
