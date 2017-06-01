@@ -10,8 +10,14 @@ For most unit tests, the functions provided by Hspec should suffice. Sometimes, 
 
 ## Running Tests
 
-The `verigraph.cabal` file defines a test suite called `HSpecTests` that runs all discovered test suites. You can run all tests with `stack test`. This might take too long during development, so there are a few strategies for running only some of the tests.
+The `verigraph.cabal` file defines a test suite called `HSpecTests` that runs all discovered test suites. You can run all tests with the following command:
+
+```sh
+stack test --test-arguments '+RTS -N -RTS'
+```
+
+This might take too long during development, even if it runs tests in parallel. So there are a few strategies for running only some of the tests.
 
 You may want to select only some test suites (or cases) to run. For that, you may use the options `--skip PATTERN` and `--match PATTERN` or `-m PATTERN`. So the call `stack test --test-arguments="-m Graph.Morphism"` will only run the suites for graph morphisms, while the call `stack test --test-argument-"--skip Graph.Morphism"` will skip these suites.
 
-Another useful feature is keeping track of failed tests and only re-running those that failed, which is possible with `stack test --test-arguments="--failure-report .hspec-failres --rerun --rerun-all-on-success"`. You may [use a configuration file](https://hspec.github.io/rerun.html) to always have this behaviour.
+Another useful feature is keeping track of failed tests and only re-running those that failed, which is possible with `stack test --test-arguments="--failure-report .hspec-failures --rerun --rerun-all-on-success"`. We have a [configuration file](https://hspec.github.io/rerun.html) in the project root to always have this behaviour.
